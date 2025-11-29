@@ -1,0 +1,74 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  background: #f3f6fa;
+}
+
+
+.page-wrapper {
+  padding: 20px;
+  display: flex;
+  gap: 20px;
+}
+
+.panel {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.task-pill:hover {
+  opacity: 0.9;
+  box-shadow: 0 0 0 2px white;
+}
+
+.resize-handle {
+  transition: transform 0.12s;
+}
+
+.resize-handle:hover {
+  transform: scale(1.2);
+}
+
+button {
+  cursor: pointer;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  padding: 4px 10px;
+  background: white;
+  font-size: 13px;
+  transition: 0.12s;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+button:active {
+  transform: scale(0.96);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 6px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-2px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
