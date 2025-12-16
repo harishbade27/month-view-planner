@@ -242,6 +242,7 @@ const CalendarGrid: React.FC = () => {
                     overflow: "hidden",
                     display: "grid",
                     gridTemplateColumns: "repeat(7, 1fr)",
+                    cursor: "pointer",
                 }}
             >
                 {days.map((day) => {
@@ -271,6 +272,13 @@ const CalendarGrid: React.FC = () => {
                                 padding: 6,
                                 minHeight: 95,
                                 background: highlight ? "#dbebff" : "#fff",
+                                transition: "background 0.15s ease",
+                            }}
+                            onMouseOver={(e) => {
+                                if (!highlight) e.currentTarget.style.background = "#f1f5f9";
+                            }}
+                            onMouseOut={(e) => {
+                                if (!highlight) e.currentTarget.style.background = "#fff";
                             }}
                         >
                             <div>

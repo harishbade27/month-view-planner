@@ -75,6 +75,7 @@ const TaskModal: React.FC<Props> = ({
             borderRadius: 6,
             border: "1px solid #d2d5da",
             fontSize: 14,
+            cursor: "pointer",
           }}
         >
           <option value="" disabled>
